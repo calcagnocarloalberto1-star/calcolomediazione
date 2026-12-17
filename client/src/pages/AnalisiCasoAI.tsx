@@ -32,6 +32,7 @@ import {
     MINORS_NOTICE_VERSION, MINORS_NOTICE_TEXT, MINORS_CONFIRMATION_LABELS,
     MINORS_CATEGORIZATION_QUESTION, MINORS_FAMILY_QUESTION, type MinorsStatus,
 } from "@shared/minori-preflight";
+import { requisitiMancanti } from "@shared/requisiti-avvio-analisi";
 
 // ─── COSTANTI ────────────────────────────────────────────────────────────────
 const PIPELINE_STEPS = [
@@ -275,6 +276,18 @@ const [minorsPathEnabled, setMinorsPathEnabled] = useState(false);
   const minorsReinforcedConfirmed = minorsStatus === "no"
   ? familyStatus === "no"
     : (minorsPathEnabled && minorsConfirmations.every(Boolean));
+
+  const mancanti = requisitiMancanti({
+    minori: minorsStatus,
+    familiare: familyStatus,
+    percorsoMinoriConfermato: minorsReinforcedConfirmed,
+    percorsoMinoriAttivo: minorsPathEnabled,
+    titolo,
+    descrizione,
+    uso: usoDichiarato,
+    accordoRegistrato: accordoToken !== null,
+    informativaLetta: privacyAcknowledged,
+  });
 
   const changeMinorsStatus = (value: MinorsStatus) => {
     // Una nuova classificazione invalida ogni attestazione e ogni documento
@@ -1542,6 +1555,15 @@ try {
                 : !caseAiEnabled ? "Nuove analisi sospese"
                 : <><Brain className="w-5 h-5 mr-2" />Avvia Analisi AI</>}
             </Button>
+
+            {caseAiEnabled && !isRunning && mancanti.length > 0 && (
+              <div className="border-2 border-foreground/30 p-3 text-sm" role="status" data-testid="avviso-requisiti-mancanti">
+                <p className="font-semibold">Per avviare l'analisi manca ancora:</p>
+                <ul className="list-disc pl-5">
+                  {mancanti.map(voce => <li key={voce}>{voce}</li>)}
+                </ul>
+              </div>
+            )}
 
             {/* SEO-04: blocco "Criteri di calcolo e avvertenza legale" riportato al
                 componente condiviso DisclaimerLegale (già usato da Calcolatore,
