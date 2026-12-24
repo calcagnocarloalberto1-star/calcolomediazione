@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════════════════════════════════
 // Database giurisprudenziale sulla mediazione civile e commerciale
 // Dal 2010 (D.Lgs. 28/2010) ad oggi
-// Aggiornato a dicembre 2026 — 107 pronunce
+// Aggiornato a dicembre 2026 — 110 pronunce
 // ═══════════════════════════════════════════════════════════════════════════
 
 export interface Sentenza {
@@ -1792,6 +1792,54 @@ export const sentenze: Sentenza[] = [
     riferimentiNormativi: ["Artt. 5 e 8 D.Lgs. 28/2010", "D.Lgs. 216/2024"],
     temiChiave: ["delega cumulativa", "partecipazione personale", "videoconferenza", "improcedibilità"],
     fonteUrl: "https://mediacon.org/mediazione-delega-cumulativa-tribunale-firenze-4349-2026/",
+  },
+
+  {
+    id: 114,
+    organo: "Tribunale di Napoli",
+    tipoOrgano: "tribunale",
+    numero: "14620",
+    anno: 2026,
+    data: "2026-11-26",
+    titolo: "Il procuratore speciale non può subdelegare la partecipazione",
+    categoria: "Procura sostanziale",
+    massima: "Nella mediazione obbligatoria chi ha ricevuto la procura speciale sostanziale non può farsi sostituire da un altro, nel caso un avvocato delegato oralmente: la partecipazione è invalida e la condizione di procedibilità non è soddisfatta. Domanda del creditore improcedibile e decreto ingiuntivo revocato. Sez. II.",
+    nota: "Attenzione: estremi e sintesi tratti da un'unica fonte divulgativa (laleggepertutti.it), non riscontrati sul testo integrale. Verificare il provvedimento prima di citarlo.",
+    riferimentiNormativi: ["Art. 8 D.Lgs. 28/2010", "Artt. 1392 e 1717 c.c."],
+    temiChiave: ["procura sostanziale", "subdelega", "decreto ingiuntivo"],
+    fonteUrl: "https://www.laleggepertutti.it/859672_mediazione-e-conciliazione-che-cosa-dicono-le-ultime-sentenze",
+  },
+
+  {
+    id: 115,
+    organo: "Tribunale di Messina",
+    tipoOrgano: "tribunale",
+    numero: "1219",
+    anno: 2026,
+    data: "2026-12-07",
+    titolo: "Mediazione volontaria ed effetti sulla decadenza",
+    categoria: "Prescrizione e decadenza",
+    massima: "Secondo l'ordinanza, l'interruzione della prescrizione e l'impedimento della decadenza valgono solo per la mediazione obbligatoria: la mediazione volontaria non ha evitato la scadenza del termine annuale dell'azione di manutenzione. Orientamento non pacifico: la lettera dell'art. 8, co. 2, D.Lgs. 28/2010 non distingue e altri giudici estendono gli effetti anche alla mediazione volontaria.",
+    nota: "Attenzione: estremi e sintesi tratti da un'unica fonte divulgativa (laleggepertutti.it), non riscontrati sul testo integrale. Verificare il provvedimento prima di citarlo.",
+    riferimentiNormativi: ["Art. 8, co. 2, D.Lgs. 28/2010", "Artt. 1168 e 1170 c.c."],
+    temiChiave: ["mediazione volontaria", "decadenza", "prescrizione", "azione possessoria"],
+    fonteUrl: "https://www.laleggepertutti.it/859672_mediazione-e-conciliazione-che-cosa-dicono-le-ultime-sentenze",
+  },
+
+  {
+    id: 116,
+    organo: "Cass. civ.",
+    tipoOrgano: "cassazione",
+    numero: "31656",
+    anno: 2026,
+    data: "2026-12-12",
+    titolo: "L'amministratore cessato non può delegare la rappresentanza in mediazione",
+    categoria: "Condominio",
+    massima: "L'amministratore il cui incarico è cessato può compiere solo le attività urgenti (art. 1129, co. 8, c.c.) e non può conferire a terzi il potere di rappresentare il condominio in mediazione. Decisione cassata con rinvio perché si verifichi se l'amministratore fosse in carica quando ha nominato il difensore. Sez. II.",
+    nota: "Attenzione: estremi e sintesi tratti da un'unica fonte divulgativa (laleggepertutti.it), non riscontrati sul testo integrale. Verificare il provvedimento prima di citarlo.",
+    riferimentiNormativi: ["Art. 1129, co. 8, c.c.", "D.Lgs. 28/2010"],
+    temiChiave: ["amministratore", "prorogatio", "procura", "condominio"],
+    fonteUrl: "https://www.laleggepertutti.it/859672_mediazione-e-conciliazione-che-cosa-dicono-le-ultime-sentenze",
   },
 ];
 
