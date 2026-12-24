@@ -41,6 +41,7 @@ const PAGE_SOURCES: Record<string, string[]> = {
   ],
   "/credito-imposta": ["client/src/pages/CreditoImposta.tsx"],
   "/strategie-negoziazione": ["client/src/pages/StrategieNegoziazione.tsx"],
+  "/libro": ["client/src/pages/Libro.tsx"],
   "/glossario": ["client/src/pages/Glossario.tsx"],
   "/chi-siamo": ["client/src/pages/ChiSiamo.tsx"],
   "/contatti": ["client/src/pages/Contatti.tsx"],
