@@ -71,11 +71,10 @@ export default function ProcuraSostanzialeMediazione() {
               </li>
               <li>
                 <strong className="text-foreground">Procura sostanziale a un avvocato diverso dal difensore</strong> —
-                sempre ammissibile, ed è la soluzione prudenziale anche alla luce di{" "}
-                <Link href="/giurisprudenza/cassazione-9608-2026-fondamentale-il-difensore-non-puo-cumulare-i-ruoli-di">
+                sempre ammissibile, purché munito di procura sostanziale. Sulla distinzione tra parte e difensore si veda{" "}
+                <Link href="/giurisprudenza/cassazione-9608-2026-procedibilita">
                   <span className="underline cursor-pointer text-foreground font-medium">Cass. civ., Sez. III, ord. n. 9608 del 15 aprile 2026</span>
-                </Link>
-                , secondo cui il difensore non può cumulare in sé i distinti ruoli di parte e di suo assistente.
+                </Link>.
               </li>
               <li>
                 <strong className="text-foreground">Procura sostanziale al medesimo difensore</strong> — è oggi
@@ -96,11 +95,10 @@ export default function ProcuraSostanzialeMediazione() {
               <div className="text-sm text-amber-900">
                 <p className="font-semibold mb-1">Nota di prudenza operativa</p>
                 <p>
-                  Cass. 10978/2026 è recentissima e potrebbe non essere ancora consolidata in tutti gli organismi di
-                  mediazione. Si consiglia di valutare caso per caso e, ove possibile, di documentare con precisione
-                  la procura sostanziale e la sua distinzione dalla procura alle liti. In caso di dubbio, la procura a
-                  un avvocato diverso dal difensore (o a un terzo) resta la soluzione più prudente perché non dipende
-                  dall'orientamento più recente.
+                  Le Cass. 10978/2026 e 21405/2026 ammettono che il rappresentante sia il difensore, purché la procura
+                  attribuisca poteri dispositivi reali; la n. 21405 la considera un’eccezione rispetto alla partecipazione
+                  personale. Sulla forma, Cass. 20992/2026 ha ritenuto necessaria l’identificazione del delegante con firma
+                  autenticata (non dal difensore): in caso di dubbio conviene documentarla con certezza.
                 </p>
               </div>
             </div>
