@@ -38,6 +38,7 @@ const SentenzaDetail = lazy(() => import("@/pages/SentenzaDetail"));
 const CreditoImposta = lazy(() => import("@/pages/CreditoImposta"));
 const Antiriciclaggio = lazy(() => import("@/pages/Antiriciclaggio"));
 const AntiriciclaggioGuida = lazy(() => import("@/pages/AntiriciclaggioGuida"));
+const Libro = lazy(() => import("@/pages/Libro"));
 const NotFound = lazy(() => import("@/pages/not-found"));
 const Admin = lazy(() => import("@/pages/Admin"));
 const StrategieNegoziazione = lazy(() => import("@/pages/StrategieNegoziazione"));
@@ -121,6 +122,7 @@ function AppRouter() {
       </Route>
       <Route path="/antiriciclaggio-guida" component={AntiriciclaggioGuida} />
       <Route path="/trasferimento-immobiliare-mediazione" component={TrasferimentoImmobiliareMediazione} />
+      <Route path="/libro" component={Libro} />
       <Route path="/admin" component={Admin} />
       <Route component={NotFound} />
     </Switch>
