@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════════════════════════════════
 // Database giurisprudenziale sulla mediazione civile e commerciale
 // Dal 2010 (D.Lgs. 28/2010) ad oggi
-// Aggiornato a dicembre 2026 — 110 pronunce
+// Aggiornato a dicembre 2026 — 108 pronunce
 // ═══════════════════════════════════════════════════════════════════════════
 
 export interface Sentenza {
@@ -64,7 +64,6 @@ export const sentenze: Sentenza[] = [
     nota: "La mediazione obbligatoria è stata reintrodotta con D.L. 69/2013, convertito con L. 98/2013, che ha fornito la base legislativa mancante. La sentenza ha avuto effetti solo temporanei.",
     riferimentiNormativi: ["Art. 76 Cost.", "Art. 5 D.Lgs. 28/2010 (testo originario)", "D.L. 69/2013"],
     temiChiave: ["incostituzionalità", "eccesso di delega", "mediazione obbligatoria", "art. 76 Cost.", "condizione di procedibilità"],
-    fonteUrl: "https://www.cortecostituzionale.it",
   },
 
   {
@@ -81,7 +80,6 @@ export const sentenze: Sentenza[] = [
     nota: "Pronuncia spartiacque. La Cassazione (ord. n. 7974/2024) ha poi individuato come data spartiacque il 21 gennaio 2022. La Riforma Cartabia (D.Lgs. 149/2022) ha organicamente regolamentato il gratuito patrocinio in mediazione negli artt. 15-bis/15-undecies D.Lgs. 28/2010.",
     riferimentiNormativi: ["Artt. 3 e 24 Cost.", "Art. 74, co. 2, D.P.R. 115/2002", "Art. 75, co. 1, D.P.R. 115/2002", "Artt. 15-bis/15-undecies D.Lgs. 28/2010"],
     temiChiave: ["gratuito patrocinio", "patrocinio a spese dello Stato", "incostituzionalità", "accesso alla giustizia", "art. 24 Cost."],
-    fonteUrl: "https://www.cortecostituzionale.it",
   },
 
   // ══════════════════════════════════════════════════════════════════════════
@@ -101,7 +99,6 @@ export const sentenze: Sentenza[] = [
     principioDiDiritto: "La domanda di mediazione produce sulla prescrizione gli effetti della domanda giudiziale e impedisce la decadenza per una sola volta, indipendentemente che la mediazione sia obbligatoria o volontaria, trattandosi di strumento di risoluzione alternativa delle controversie su diritti disponibili.",
     riferimentiNormativi: ["Art. 8, co. 2, D.Lgs. 28/2010", "Art. 2943 c.c.", "Art. 2 D.Lgs. 28/2010"],
     temiChiave: ["prescrizione", "decadenza", "domanda mediazione", "effetti interruttivi", "mediazione volontaria"],
-    fonteUrl: "https://www.mondoadr.it",
   },
 
   {
@@ -155,7 +152,6 @@ export const sentenze: Sentenza[] = [
     principioDiDiritto: "La partecipazione alla mediazione obbligatoria da parte di un soggetto privo di procura sostanziale equivale a mancata partecipazione e determina l'improcedibilità della domanda giudiziale.",
     riferimentiNormativi: ["Art. 5, co. 1, D.Lgs. 28/2010", "Art. 8 D.Lgs. 28/2010"],
     temiChiave: ["procura sostanziale", "tamquam non esset", "improcedibilità", "partecipazione", "validità mediazione"],
-    fonteUrl: "https://www.mondoadr.it",
   },
 
   {
@@ -171,7 +167,6 @@ export const sentenze: Sentenza[] = [
     nota: "ORIENTAMENTO SUPERATO. Le Sezioni Unite con sentenza n. 19596/2020 hanno definitivamente stabilito che l'onere grava sul creditore opposto (attore in senso sostanziale). Questo orientamento è ora privo di validità pratica.",
     riferimentiNormativi: ["Art. 5, co. 1-bis, D.Lgs. 28/2010"],
     temiChiave: ["decreto ingiuntivo", "opposizione", "onere mediazione", "opponente", "orientamento superato"],
-    fonteUrl: "https://www.mondoadr.it",
   },
 
   {
@@ -187,7 +182,6 @@ export const sentenze: Sentenza[] = [
     nota: "ORIENTAMENTO SUPERATO dalla Riforma Cartabia. L'art. 5-ter D.Lgs. 28/2010, in vigore dal 30 giugno 2023, ha eliminato la necessità della delibera preventiva per la partecipazione alla mediazione. La delibera è ora richiesta solo per approvare l'accordo o la proposta del mediatore.",
     riferimentiNormativi: ["Art. 5 D.Lgs. 28/2010 (testo pre-Cartabia)", "Art. 71-quater disp. att. c.c. (testo pre-Cartabia)"],
     temiChiave: ["condominio", "delibera assembleare", "amministratore", "partecipazione mediazione", "orientamento pre-Cartabia"],
-    fonteUrl: "https://www.101mediatori.it",
   },
 
   {
@@ -202,7 +196,6 @@ export const sentenze: Sentenza[] = [
     massima: "In materia di mediazione obbligatoria, anche dopo le modifiche introdotte dalla Riforma Cartabia (D.Lgs. 149/2022), permane la necessità della comparizione personale delle parti assistite dal difensore. La parte può farsi sostituire dal proprio difensore purché munito di procura sostanziale con poteri di disposizione del diritto controverso. L'art. 8, co. 4, D.Lgs. 28/2010 (come novellato) conferma e rafforza il principio della partecipazione personale con possibilità di delega in presenza di giustificati motivi.",
     riferimentiNormativi: ["Art. 8, co. 4, D.Lgs. 28/2010 (testo post-Cartabia)", "D.Lgs. 149/2022"],
     temiChiave: ["procura sostanziale", "Riforma Cartabia", "partecipazione personale", "giustificati motivi", "delega"],
-    fonteUrl: "https://www.mondoadr.it",
   },
 
   {
@@ -217,7 +210,6 @@ export const sentenze: Sentenza[] = [
     massima: "In presenza di legittimazione disgiunta o comproprietà, la mediazione è validamente esperita anche se vi partecipa uno solo dei soggetti legittimati. È sufficiente che il tentativo di conciliazione sia esperito da almeno uno dei soggetti titolari del diritto controverso, senza che sia necessaria la partecipazione di tutti i comproprietari o litisconsorti facoltativi.",
     riferimentiNormativi: ["Art. 5 D.Lgs. 28/2010", "Art. 8 D.Lgs. 28/2010"],
     temiChiave: ["comproprietà", "legittimazione disgiunta", "litisconsorzio facoltativo", "condizione di procedibilità", "partecipazione"],
-    fonteUrl: "https://www.adrprogestitalia.it",
   },
 
   {
@@ -232,7 +224,6 @@ export const sentenze: Sentenza[] = [
     massima: "È nulla la delibera condominiale che approva lavori straordinari o innovazioni senza la contestuale costituzione del fondo speciale previsto dall'art. 1135, co. 1, n. 4, c.c., trattandosi di disposizione imperativa. La nullità della delibera è rilevabile senza limiti di tempo. Ai fini dell'impugnazione in giudizio, la mediazione costituisce comunque condizione di procedibilità obbligatoria in materia condominiale.",
     riferimentiNormativi: ["Art. 1135, co. 1, n. 4, c.c.", "Art. 5 D.Lgs. 28/2010"],
     temiChiave: ["delibera nulla", "fondo speciale", "lavori straordinari", "norma imperativa", "condominio"],
-    fonteUrl: "https://www.mondoadr.it",
   },
 
   {
@@ -247,7 +238,6 @@ export const sentenze: Sentenza[] = [
     massima: "In tema di immissioni rumorose provenienti da locali commerciali in condominio, l'amministratore condominiale è tenuto ad attivarsi per tutelare i condomini dal disturbo, potendo agire anche in sede di mediazione senza necessità di delibera preventiva ex art. 5-ter D.Lgs. 28/2010. La responsabilità del locatore per le immissioni del conduttore sussiste quando il locatore era a conoscenza dell'attività svolta e poteva impedirla.",
     riferimentiNormativi: ["Art. 844 c.c.", "Art. 5-ter D.Lgs. 28/2010", "Art. 1131 c.c."],
     temiChiave: ["immissioni rumorose", "locali commerciali", "condominio", "amministratore", "locatore", "responsabilità"],
-    fonteUrl: "https://studiolegaledolcepalermo.it",
   },
 
   {
@@ -262,7 +252,6 @@ export const sentenze: Sentenza[] = [
     massima: "La clausola compromissoria contenuta in un regolamento condominiale predisposto unilateralmente dal costruttore e inserita nel contratto di acquisto è nulla per violazione della disciplina consumeristica, in quanto clausola vessatoria non negoziata individualmente. Il consumatore non può essere privato del diritto di adire il giudice ordinario tramite una clausola imposta unilateralmente.",
     riferimentiNormativi: ["Art. 33 D.Lgs. 206/2005 (Codice del Consumo)", "Art. 1341 c.c.", "Art. 1469-bis c.c."],
     temiChiave: ["clausola compromissoria", "regolamento condominiale", "vessatorietà", "consumatore", "costruttore", "arbitrato"],
-    fonteUrl: "https://studiolegaledolcepalermo.it",
   },
 
   {
@@ -277,7 +266,6 @@ export const sentenze: Sentenza[] = [
     massima: "L'art. 30 della L. 220/2012 (riforma del condominio) si applica alle procedure esecutive individuali e non a quelle concorsuali. Nelle procedure concorsuali, i crediti condominiali anteriori seguono le regole del concorso. La mediazione condominiale per il recupero dei crediti rientra nelle attribuzioni ordinarie dell'amministratore ex art. 1131 c.c. e non richiede delibera assembleare preventiva.",
     riferimentiNormativi: ["Art. 30 L. 220/2012", "Art. 63 disp. att. c.c.", "Art. 1131 c.c.", "Art. 5-ter D.Lgs. 28/2010"],
     temiChiave: ["oneri condominiali", "esecuzione forzata", "procedure concorsuali", "art. 30 L. 220/2012", "recupero crediti"],
-    fonteUrl: "https://studiolegaledolcepalermo.it",
   },
 
   {
@@ -292,23 +280,8 @@ export const sentenze: Sentenza[] = [
     massima: "La distinzione tra vendita a corpo e vendita a misura rileva ai fini della determinazione del prezzo e delle eventuali integrazioni o riduzioni. In materia di trasferimento immobiliare, l'accordo raggiunto in sede di mediazione che definisce queste questioni gode dell'esenzione dall'imposta di registro fino a €100.000 ex art. 17 D.Lgs. 28/2010.",
     riferimentiNormativi: ["Art. 1537 c.c.", "Art. 1538 c.c.", "Art. 17 D.Lgs. 28/2010"],
     temiChiave: ["vendita a corpo", "vendita a misura", "trasferimento immobiliare", "accordo mediazione", "esenzione fiscale"],
-    fonteUrl: "https://studiolegaledolcepalermo.it",
   },
 
-  {
-    id: 16,
-    organo: "Cass. civ., Sez. II",
-    tipoOrgano: "cassazione",
-    numero: "23093",
-    anno: 2025,
-    data: "2025-08-11",
-    titolo: "Sezioni Unite: questione controversa del diritto civile — chiarimento definitivo",
-    categoria: "Condizione di procedibilità",
-    massima: "Le Sezioni Unite della Cassazione intervengono per risolvere un contrasto interpretativo di particolare rilevanza nel diritto civile, ribadendo il principio di effettività della mediazione e la necessità che il tentativo sia genuino e non meramente formale. La condizione di procedibilità si considera soddisfatta solo quando vi è stata una reale opportunità di confronto tra le parti.",
-    riferimentiNormativi: ["Art. 5 D.Lgs. 28/2010", "Art. 8 D.Lgs. 28/2010"],
-    temiChiave: ["Sezioni Unite", "effettività mediazione", "condizione di procedibilità", "partecipazione sostanziale"],
-    fonteUrl: "https://studiolegaledolcepalermo.it",
-  },
 
   {
     id: 17,
@@ -322,7 +295,6 @@ export const sentenze: Sentenza[] = [
     massima: "L'amministratore di condominio ha l'obbligo di attivarsi — anche in sede di mediazione senza necessità di delibera preventiva ex art. 5-ter D.Lgs. 28/2010 — quando vi sia un danno alle parti comuni o ai condomini derivante da situazioni che rientrano nelle sue attribuzioni ordinarie. La mancata attivazione può generare responsabilità dell'amministratore verso i condomini.",
     riferimentiNormativi: ["Art. 5-ter D.Lgs. 28/2010", "Art. 1130 c.c.", "Art. 1131 c.c.", "Art. 1218 c.c."],
     temiChiave: ["amministratore condominio", "doveri", "responsabilità", "parti comuni", "obbligo di attivarsi"],
-    fonteUrl: "https://studiolegaledolcepalermo.it",
   },
 
   {
@@ -340,20 +312,6 @@ export const sentenze: Sentenza[] = [
     fonteUrl: "https://www.assiac.it/rassegna-giurisprudenziale-2025/",
   },
 
-  {
-    id: 19,
-    organo: "Cass. civ., Sez. II",
-    tipoOrgano: "cassazione",
-    numero: "5474",
-    anno: 2025,
-    data: "2025-03-01",
-    titolo: "Accettazione dell'eredità e mediazione: valenza giuridica della denuncia",
-    categoria: "Condizione di procedibilità",
-    massima: "La Cassazione interviene su due questioni centrali per il contenzioso successorio: la valenza giuridica della denuncia come atto di accettazione tacita dell'eredità e l'obbligatorietà della mediazione nelle controversie in materia di successioni ereditarie. La mediazione è condizione di procedibilità per le controversie successorie ex art. 5 D.Lgs. 28/2010 e deve essere esperita prima di adire il giudice.",
-    riferimentiNormativi: ["Art. 5, co. 1, D.Lgs. 28/2010", "Art. 476 c.c.", "Art. 480 c.c."],
-    temiChiave: ["successioni", "accettazione eredità", "denuncia", "mediazione obbligatoria", "controversie successorie"],
-    fonteUrl: "https://www.osservatorioconflitticonciliazione.it",
-  },
 
   // ══════════════════════════════════════════════════════════════════════════
   // CORTI D'APPELLO
@@ -369,10 +327,9 @@ export const sentenze: Sentenza[] = [
     titolo: "Procura sostanziale al difensore in mediazione: non richiede autenticazione notarile se distinta dalla procura alle liti",
     categoria: "Procura sostanziale",
     massima: "Sebbene sia necessaria la comparizione personale delle parti alla mediazione obbligatoria, queste possono farsi sostituire da un rappresentante sostanziale, che può anche essere il difensore che le assiste, purché munito di idonea procura speciale sostanziale distinta dalla procura alle liti. La procura sostanziale per la mediazione non richiede autenticazione notarile.",
-    nota: "Conferma Cass. 8473/2019 e anticipa Cass. 14676/2025. Da coordinare con Cass. 9608/2026 che vieta il cumulo difensore/parte.",
+    nota: "Conferma Cass. 8473/2019 e anticipa Cass. 14676/2025. Sul cumulo tra difensore e rappresentante si vedano Cass. 10978/2026 e 21405/2026.",
     riferimentiNormativi: ["Art. 8, co. 4, D.Lgs. 28/2010", "Cass. 8473/2019"],
     temiChiave: ["procura sostanziale", "autenticazione notarile", "difensore", "Corte d'Appello Milano", "forma procura"],
-    fonteUrl: "https://www.mondoadr.it",
   },
 
   {
@@ -406,7 +363,6 @@ export const sentenze: Sentenza[] = [
     massima: "Ai fini della tempestività della domanda di mediazione obbligatoria e per impedire la decadenza ex art. 1137, co. 2, c.c. nell'impugnazione di delibere assembleari, rileva la comunicazione alla controparte dell'avvenuta presentazione della domanda di mediazione, e non la data di convocazione dinanzi all'organismo. La comunicazione alla parte in persona dell'amministratore in carica è requisito essenziale.",
     riferimentiNormativi: ["Art. 8, co. 2, D.Lgs. 28/2010", "Art. 1137, co. 2, c.c."],
     temiChiave: ["decadenza", "impugnazione delibera", "comunicazione domanda", "convocazione", "amministratore in carica"],
-    fonteUrl: "https://www.101mediatori.it",
   },
 
   {
@@ -421,7 +377,6 @@ export const sentenze: Sentenza[] = [
     massima: "Nell'opposizione a decreto ingiuntivo su rapporto bancario (materia soggetta a mediazione obbligatoria), l'onere di attivare il procedimento di mediazione grava sul creditore opposto, attore in senso sostanziale, in applicazione del principio fissato da Cass. SS.UU. 19596/2020 e recepito dall'art. 5-bis D.Lgs. 28/2010. Il mancato esperimento entro il termine fissato dal giudice determina l'improcedibilità della domanda monitoria e la revoca del decreto ingiuntivo.",
     riferimentiNormativi: ["Art. 5-bis D.Lgs. 28/2010", "Cass. SS.UU. 19596/2020", "Art. 648 c.p.c.", "Art. 649 c.p.c."],
     temiChiave: ["decreto ingiuntivo", "opposizione", "banca", "creditore opposto", "onere mediazione", "improcedibilità"],
-    fonteUrl: "https://www.mondoadr.it",
   },
 
   {
@@ -437,7 +392,6 @@ export const sentenze: Sentenza[] = [
     nota: "Riafferma SS.UU. 17781/2013 contro pronunce di merito divergenti (Trib. Lagonegro 615/2025, Trib. Milano n.r.g. 39527/2024) che avevano negato l'effetto alla mediazione volontaria.",
     riferimentiNormativi: ["Art. 8, co. 2, D.Lgs. 28/2010", "Cass. SS.UU. 17781/2013"],
     temiChiave: ["mediazione facoltativa", "prescrizione", "decadenza", "effetti interruttivi", "contrasto giurisprudenziale"],
-    fonteUrl: "https://www.mondoadr.it",
   },
 
   {
@@ -452,7 +406,6 @@ export const sentenze: Sentenza[] = [
     massima: "La parte che riceve la convocazione a un organismo di mediazione territorialmente incompetente deve eccepire il difetto di competenza territoriale immediatamente, al momento della ricezione, e non attendere di farlo valere nel successivo giudizio. La parte che partecipa alla mediazione senza eccepire l'incompetenza territoriale, e poi la solleva in giudizio, incorre nelle sanzioni ex art. 12-bis D.Lgs. 28/2010.",
     riferimentiNormativi: ["Art. 4 D.Lgs. 28/2010", "Art. 12-bis D.Lgs. 28/2010"],
     temiChiave: ["competenza territoriale", "organismo mediazione", "eccezione tardiva", "sanzioni art. 12-bis"],
-    fonteUrl: "https://www.cfnews.it",
   },
 
   {
@@ -483,7 +436,6 @@ export const sentenze: Sentenza[] = [
     massima: "Il convenuto che, non partecipando alla mediazione obbligatoria, costringe l'attore a procedere in giudizio, incorre in una condotta processuale scorretta che il giudice può valutare ai fini della liquidazione delle spese. Il giudice ha disposto il pagamento delle spese legali secondo i minimi tariffari, censurando il disinteresse per la risoluzione bonaria della controversia.",
     riferimentiNormativi: ["Art. 12-bis D.Lgs. 28/2010", "Art. 91 c.p.c.", "Art. 96 c.p.c."],
     temiChiave: ["mancata partecipazione", "spese legali", "condotta processuale", "risoluzione bonaria", "sanzione"],
-    fonteUrl: "https://www.officiumnpl.com",
   },
 
   {
@@ -498,7 +450,6 @@ export const sentenze: Sentenza[] = [
     massima: "La delega alla partecipazione in mediazione richiede una procura speciale sostanziale che attribuisca al delegato i poteri di disporre dei diritti controversi, di negoziare e di sottoscrivere l'accordo. La sola procura alle liti è insufficiente. La Corte d'Appello di Napoli conferma l'orientamento di Cass. 8473/2019, precisando che la procura deve avere come oggetto specifico la partecipazione alla mediazione.",
     riferimentiNormativi: ["Art. 8 D.Lgs. 28/2010", "Cass. 8473/2019"],
     temiChiave: ["delega mediazione", "procura sostanziale", "procura alle liti", "Corte d'Appello Napoli", "poteri dispositivi"],
-    fonteUrl: "https://www.officiumnpl.com",
   },
 
   {
@@ -513,7 +464,6 @@ export const sentenze: Sentenza[] = [
     massima: "Qualora l'attore che ha promosso il tentativo di mediazione obbligatoria si sia fatto rappresentare da un soggetto privo di valida procura sostanziale, il tentativo di mediazione è da ritenersi non validamente esperito, con conseguente improcedibilità della domanda giudiziale.",
     riferimentiNormativi: ["Art. 5 D.Lgs. 28/2010", "Art. 8 D.Lgs. 28/2010"],
     temiChiave: ["procura sostanziale", "improcedibilità", "mediazione obbligatoria", "partecipazione non valida"],
-    fonteUrl: "https://www.brocardi.it",
   },
 
   {
@@ -528,7 +478,6 @@ export const sentenze: Sentenza[] = [
     massima: "La partecipazione alla mediazione da parte di un soggetto sprovvisto di procura sostanziale equivale alla mancata partecipazione. Il tentativo di mediazione si considera come non avvenuto (tamquam non esset) e la successiva azione giudiziale è improcedibile per mancato esperimento della condizione di procedibilità.",
     riferimentiNormativi: ["Art. 5 D.Lgs. 28/2010", "Cass. 8473/2019", "Cass. 18068/2019"],
     temiChiave: ["procura sostanziale", "tamquam non esset", "improcedibilità", "Roma", "mediazione obbligatoria"],
-    fonteUrl: "https://www.brocardi.it",
   },
 
   {
@@ -543,7 +492,6 @@ export const sentenze: Sentenza[] = [
     massima: "Nella mediazione obbligatoria, la partecipazione di un soggetto sprovvisto di procura sostanziale non soddisfa la condizione di procedibilità. Il giudice deve dichiarare l'improcedibilità della domanda giudiziale proposta senza valido esperimento della mediazione.",
     riferimentiNormativi: ["Art. 5 D.Lgs. 28/2010", "Cass. 8473/2019", "Cass. 18068/2019"],
     temiChiave: ["procura sostanziale", "improcedibilità", "Napoli", "mediazione obbligatoria"],
-    fonteUrl: "https://www.brocardi.it",
   },
 
   {
@@ -660,7 +608,6 @@ export const sentenze: Sentenza[] = [
     nota: "Conferma e consolida l'orientamento che privilegia la sostanza sull'adempimento formale del termine di avvio. Già anticipato da Cass. SS.UU. 19596/2020.",
     riferimentiNormativi: ["Art. 5-quater D.Lgs. 28/2010", "Art. 8 D.Lgs. 28/2010"],
     temiChiave: ["mediazione demandata", "termine 15 giorni", "non perentorio", "condizione di procedibilità", "udienza di rinvio"],
-    fonteUrl: "https://www.mondoadr.it",
   },
 
 
@@ -676,7 +623,6 @@ export const sentenze: Sentenza[] = [
     massima: "La condizione di procedibilità della mediazione obbligatoria richiede una partecipazione sostanziale della parte, non meramente formale. Non è sufficiente la presenza simbolica o l'invio di un soggetto privo di effettiva capacità decisionale. La parte deve comparire personalmente o tramite rappresentante munito di poteri reali di disposizione del diritto controverso.",
     riferimentiNormativi: ["Art. 8, co. 4, D.Lgs. 28/2010", "Art. 5, co. 1, D.Lgs. 28/2010"],
     temiChiave: ["partecipazione sostanziale", "condizione di procedibilità", "presenza personale", "procura sostanziale"],
-    fonteUrl: "https://www.mondoadr.it",
   },
 
   {
@@ -720,7 +666,7 @@ export const sentenze: Sentenza[] = [
     titolo: "Procura sostanziale per mediazione: non richiede riferimento alla singola controversia né autenticazione notarile",
     categoria: "Procura sostanziale",
     massima: "La procura sostanziale conferita per la partecipazione alla mediazione non deve necessariamente contenere un riferimento espresso alla singola controversia oggetto della procedura. Non esiste alcun argomento normativo, né letterale né sistematico, che imponga questa specificità. Inoltre, la procura sostanziale per la mediazione non richiede autenticazione notarile, salvo il solo caso in cui l'accordo riguardi atti soggetti a trascrizione ex art. 2643 c.c. Le condizioni di procedibilità non devono essere interpretate in modo da rendere eccessivamente difficoltoso l'accesso alla giurisdizione, ai sensi dell'art. 47 della Carta dei diritti fondamentali UE.",
-    nota: "Chiarimento fondamentale: la procura sostanziale può essere generale e non notarile. Da coordinare con Cass. 9608/2026 che esclude però la cumulabilità difensore/parte.",
+    nota: "Chiarimento fondamentale: la procura sostanziale può essere generale e non notarile. Sul cumulo tra difensore e rappresentante si vedano Cass. 10978/2026 e 21405/2026.",
     riferimentiNormativi: ["Art. 8, co. 4, D.Lgs. 28/2010", "Art. 2643 c.c.", "Art. 1392 c.c.", "Art. 47 Carta diritti fondamentali UE", "CGUE Alassini 18/3/2010", "CGUE Menini 14/6/2017"],
     temiChiave: ["procura sostanziale", "autenticazione notarile", "forma procura", "accesso alla giurisdizione", "principio Alassini"],
     fonteUrl: "https://studiolegaletmc.it/2026/02/nuovo-layout-articolo-12/",
@@ -825,7 +771,7 @@ export const sentenze: Sentenza[] = [
     categoria: "Condizione di procedibilità",
     massima: "In tema di mediazione obbligatoria ex art. 5, comma 1-bis, D.Lgs. 28/2010, il preventivo esperimento del procedimento di mediazione è condizione di procedibilità della domanda, ma l'improcedibilità deve essere eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice, non oltre la prima udienza. Se ciò non avviene, il giudice d'appello può disporre la mediazione, ma non vi è obbligato.",
     principioDiDiritto: "L'eccezione di improcedibilità per mancato esperimento della mediazione obbligatoria è tempestiva solo se proposta dal convenuto entro la prima udienza del giudizio di primo grado, o rilevata d'ufficio nello stesso termine. Diversamente, la parte incorre in decadenza e in appello l'esperimento della mediazione costituisce condizione di procedibilità solo se disposto discrezionalmente dal giudice ai sensi dell'art. 5-quater.",
-    nota: "Ordinanza n. 5474 del 1 marzo 2025 (Sez. 2). Riguardava una controversia ereditaria. Conferma il precedente Cass. 4843/2019. Rilevante per la prassi: il difensore del convenuto deve attivarsi tempestivamente nelle prime difese; in mancanza, l'improcedibilità non è più rilevabile in grado di appello.",
+    nota: "Ordinanza n. 5474 del 1° marzo 2025 (Sez. 2), in una controversia ereditaria; affronta anche il valore della denuncia di successione, che non equivale di per sé ad accettazione dell'eredità. Conferma il precedente Cass. 4843/2019. Il difensore del convenuto deve eccepire l'improcedibilità nelle prime difese.",
     riferimentiNormativi: ["Art. 5, co. 1-bis, D.Lgs. 28/2010", "Art. 5-quater D.Lgs. 28/2010", "Cass. 4843/2019"],
     temiChiave: ["eccezione improcedibilità", "decadenza", "prima udienza", "appello", "mediazione delegata"],
     fonteUrl: "https://www.cfnews.it/diritto/eccezione-di-mediazione-ai-fini-dell-improcedibilit%E0-in-appello-non-pu%F2-pi%F9-essere-sollevata/",
@@ -842,7 +788,7 @@ export const sentenze: Sentenza[] = [
     categoria: "Condizione di procedibilità",
     massima: "Ai fini della procedibilità dell'azione giudiziaria nelle materie soggette a mediazione obbligatoria, è sufficiente che le parti compaiano dinanzi al mediatore per il primo incontro e che, in tale sede, manifestino la propria intenzione, anche negativa, di proseguire il procedimento. Non sussiste un obbligo di intraprendere le fasi successive della mediazione o di raggiungere un accordo.",
     principioDiDiritto: "L'onere di esperire il tentativo obbligatorio di mediazione si concretizza nell'avvio effettivo della procedura e nella comparizione delle parti al primo incontro informativo. La manifestazione, anche immediata e negativa, della volontà di non proseguire — espressa dopo le informazioni del mediatore — è sufficiente a soddisfare la condizione di procedibilità ex art. 5, co. 1-bis, D.Lgs. 28/2010.",
-    nota: "Ordinanza n. 8050/2025. Riguardava una donazione immobiliare. Conferma il consolidato indirizzo (Cass. 8473/2019) sulla natura del primo incontro come momento informativo-valutativo. Da bilanciare però con Cass. 9608/2026 che richiede la comparizione personale della parte (non basta il difensore).",
+    nota: "Ordinanza n. 8050/2025. Riguardava una donazione immobiliare. Conferma il consolidato indirizzo (Cass. 8473/2019) sulla natura del primo incontro come momento informativo-valutativo. Da bilanciare però con Cass. 9608/2026 che richiede la comparizione della parte, di persona o con un rappresentante sostanziale.",
     riferimentiNormativi: ["Art. 5, co. 1-bis, D.Lgs. 28/2010", "Art. 8 D.Lgs. 28/2010", "Cass. 8473/2019"],
     temiChiave: ["primo incontro", "indisponibilità a proseguire", "condizione di procedibilità", "funzione informativa", "donazione immobiliare"],
     fonteUrl: "https://www.mondoadr.it/giurisprudenza_art/procedibilita-basta-dichiarazione-di-indisponibilita-alla-fine-del-1-incontro/",
@@ -906,13 +852,13 @@ export const sentenze: Sentenza[] = [
     numero: "9608",
     anno: 2026,
     data: "2026-04-15",
-    titolo: "FONDAMENTALE — Il difensore non può cumulare i ruoli di parte e di assistente: la sola presenza dell'avvocato non soddisfa la condizione di procedibilità",
+    titolo: "Procedibilità: deve comparire la parte onerata, di persona o con rappresentante sostanziale; l'assenza del chiamato non blocca la causa",
     categoria: "Partecipazione personale",
-    massima: "La lettura coordinata degli artt. 5, co. 1-bis, e 8 del D.Lgs. 28/2010 — che prevedono che le parti esperiscano il procedimento di mediazione con l'assistenza degli avvocati — implica una distinzione strutturale tra la parte che partecipa e il difensore che la assiste. Ne discende che la comparizione del solo avvocato, ancorché munito di procura sostanziale, non è idonea a soddisfare la condizione di procedibilità, non potendo il difensore cumulare in sé i distinti ruoli di parte e di suo assistente. La mancata comparizione della parte chiamata non rende improcedibile la domanda della parte onerata: rileva solo sul piano sanzionatorio ex art. 12-bis e probatorio ex art. 116, co. 2, c.p.c.",
-    principioDiDiritto: "Nel procedimento di mediazione obbligatoria o demandata: (1) la presenza del solo difensore, ancorché munito di procura sostanziale, non soddisfa la condizione di procedibilità, poiché parte e avvocato sono figure strutturalmente distinte e non cumulabili; (2) la mancata comparizione della parte chiamata non determina l'improcedibilità della domanda della parte onerata, rilevando solo sul piano sanzionatorio e probatorio.",
-    nota: "Ordinanza del 15 aprile 2026 — RECENTISSIMA. Cambio di paradigma: non basta munire il difensore di procura sostanziale. La parte deve partecipare tramite soggetto DIVERSO dall'avvocato che la assiste (o personalmente). Il delegato può essere qualsiasi terzo — anche un altro avvocato non costituito nel procedimento — ma non il difensore che svolge contemporaneamente il ruolo di assistente legale. Da coordinare con Cass. 14676/2025 sulla forma della procura.",
+    massima: "La condizione di procedibilità richiede l'effettivo esperimento del procedimento: è soddisfatta quando al primo incontro compare almeno la parte onerata, personalmente o tramite un rappresentante munito di adeguati poteri sostanziali. La presenza del solo difensore privo di tali poteri non basta. La mancata comparizione della parte chiamata non rende improcedibile la domanda e rileva solo sul piano sanzionatorio e probatorio. Se nessuna parte compare, la condizione non si avvera.",
+    principioDiDiritto: "Ai fini della procedibilità è sufficiente che al primo incontro compaia la parte onerata, personalmente o tramite rappresentante sostanziale; l'assenza della parte chiamata non determina l'improcedibilità.",
+    nota: "Sulla possibilità di riunire nel difensore la funzione di assistenza e la rappresentanza sostanziale la pronuncia è stata letta in senso restrittivo da una parte dei commentatori. Cass. 10978/2026 e Cass. 21405/2026 ammettono che il rappresentante sia il difensore, purché munito di procura speciale sostanziale con poteri dispositivi effettivi.",
     riferimentiNormativi: ["Art. 5, co. 1-bis, D.Lgs. 28/2010", "Art. 8 D.Lgs. 28/2010", "Art. 12-bis D.Lgs. 28/2010", "Art. 116, co. 2, c.p.c.", "Cass. 8473/2019", "Cass. 14676/2025"],
-    temiChiave: ["difensore non può essere parte", "cumulo ruoli", "partecipazione personale", "condizione di procedibilità", "assenza chiamato", "distinzione parte-difensore", "procura sostanziale"],
+    temiChiave: ["cumulo ruoli", "partecipazione personale", "condizione di procedibilità", "assenza chiamato", "distinzione parte-difensore", "procura sostanziale"],
     fonteUrl: "https://www.mondoadr.it/giurisprudenza_art/mediazione-la-cassazione-chiude-al-formalismo-difensivo-lassenza-del-chiamato-non-invalida-la-procedura-ma-apre-un-fronte-nuovo-sulla-presenza-della-parte/",
   },
 
@@ -1112,12 +1058,12 @@ export const sentenze: Sentenza[] = [
     tipoOrgano: "corte_costituzionale",
     numero: "28",
     anno: 2026,
-    data: "2026-05-28",
+    data: "2026-03-10",
     titolo: "Patrocinio a spese dello Stato in mediazione: restituzione degli atti al giudice per ius superveniens — libera scelta del difensore anche fuori distretto",
     categoria: "Gratuito patrocinio",
     massima: "La questione di legittimità costituzionale della norma che limitava nella mediazione la scelta del difensore ai soli avvocati iscritti nel distretto dell'organismo di mediazione è restituita al giudice rimettente per rivalutazione della rilevanza, in quanto lo ius superveniens (modifica normativa del D.Lgs. 216/2024) ha eliminato il vincolo territoriale, mantenendo solo il limite della non rimborsabilità delle spese di trasferta e uniformando la disciplina a quella del processo civile. Il principio tempus regit processum impone al giudice di applicare la normativa vigente al momento della decisione.",
     principioDiDiritto: "Lo ius superveniens che elimina il vincolo territoriale nella scelta del difensore in mediazione impone la restituzione degli atti al giudice rimettente. Il beneficiario del gratuito patrocinio può ora scegliere liberamente il difensore anche fuori distretto, senza rimborso delle spese di trasferta.",
-    nota: "La modifica normativa è quella del D.Lgs. 216/2024. Fonte: mondoadr.it (28/05/2026). Pronuncia rilevante per i soggetti ammessi al patrocinio a spese dello Stato che partecipano a mediazioni.",
+    nota: "Sentenza depositata il 10 marzo 2026. La modifica normativa è quella del D.Lgs. 216/2024. Pronuncia rilevante per i soggetti ammessi al patrocinio a spese dello Stato che partecipano a mediazioni.",
     riferimentiNormativi: ["Art. 74 ss. D.P.R. 115/2002", "D.Lgs. 216/2024", "D.Lgs. 28/2010"],
     temiChiave: ["gratuito patrocinio", "mediazione civile", "scelta difensore fuori distretto", "ius superveniens", "tempus regit processum"],
     fonteUrl: "https://www.mondoadr.it/giurisprudenza_art/mediazione-e-patrocinio-a-spese-dello-stato-la-corte-costituzionale-rinvia-tutto-al-giudice-dopo-la-riforma/",
@@ -1130,12 +1076,12 @@ export const sentenze: Sentenza[] = [
     numero: "1400",
     anno: 2026,
     data: "2026-05-28",
-    titolo: "Le controversie di lavoro sono escluse dalla mediazione obbligatoria ex art. 5-bis D.Lgs. 28/2010 anche dopo la riforma Cartabia",
+    titolo: "Le controversie di lavoro sono escluse dalla mediazione obbligatoria ex D.Lgs. 28/2010 anche dopo la riforma Cartabia",
     categoria: "Condizione di procedibilità",
-    massima: "Le controversie di lavoro non rientrano nell'ambito applicativo della mediazione obbligatoria civile e commerciale di cui all'art. 5-bis D.Lgs. 28/2010, introdotto dalla riforma Cartabia (D.Lgs. 150/2022). Tali cause seguono il rito speciale del lavoro ex artt. 409 ss. c.p.c. che non prevede la mediazione come condizione di procedibilità. Il tentativo di estendere l'obbligo di mediazione alle opposizioni a decreto ingiuntivo in materia lavoristica è manifestamente infondato.",
-    principioDiDiritto: "L'art. 5-bis D.Lgs. 28/2010 riguarda esclusivamente la mediazione civile e commerciale: le controversie di lavoro ne sono escluse anche dopo la riforma Cartabia (D.Lgs. 150/2022).",
+    massima: "Le controversie di lavoro non rientrano nell'ambito applicativo della mediazione obbligatoria civile e commerciale disciplinata dal D.Lgs. 28/2010, anche dopo la riforma Cartabia (D.Lgs. 149/2022). Tali cause seguono il rito speciale del lavoro ex artt. 409 ss. c.p.c. che non prevede la mediazione come condizione di procedibilità. Il tentativo di estendere l'obbligo di mediazione alle opposizioni a decreto ingiuntivo in materia lavoristica è manifestamente infondato.",
+    principioDiDiritto: "La mediazione del D.Lgs. 28/2010 riguarda le controversie civili e commerciali: le controversie di lavoro ne sono escluse anche dopo la riforma Cartabia (D.Lgs. 149/2022).",
     nota: "Materia: opposizione a D.I. per crediti retributivi in caso di cessione di ramo d'azienda (art. 2112 c.c.). Fonte: mondoadr.it (28/05/2026). Ribadisce principio consolidato.",
-    riferimentiNormativi: ["Art. 5-bis D.Lgs. 28/2010", "Art. 409 c.p.c.", "Art. 2112 c.c.", "D.Lgs. 150/2022"],
+    riferimentiNormativi: ["Art. 5-bis D.Lgs. 28/2010", "Art. 409 c.p.c.", "Art. 2112 c.c.", "D.Lgs. 149/2022"],
     temiChiave: ["controversie di lavoro", "mediazione obbligatoria", "rito del lavoro", "esclusione", "art. 5-bis D.Lgs. 28/2010"],
     fonteUrl: "https://www.mondoadr.it/giurisprudenza_art/controversie-di-lavoro-escluse-dalla-mediazione-obbligatoria-la-riforma-cartabia-non-cambia-il-rito-del-lavoro/",
   },
@@ -1375,7 +1321,7 @@ export const sentenze: Sentenza[] = [
     categoria: "Procura sostanziale",
     massima: "Nel procedimento di mediazione obbligatoria di cui al D.Lgs. 28/2010, la comparizione personale della parte può essere sostituita da quella di un rappresentante sostanziale munito di apposita procura, anche coincidente con il difensore della parte stessa. La procura sostanziale richiede la sola forma scritta con sottoscrizione del rappresentato, senza necessità di autenticazione ex art. 1392 c.c., salvo che la legge richieda forma diversa per l'atto da compiere (es. trascrizione ex art. 2643 c.c.).",
     principioDiDiritto: "La procura sostanziale per la partecipazione alla mediazione obbligatoria può essere validamente conferita anche al medesimo difensore della parte; non richiede autenticazione notarile salvo specifica previsione di legge per la forma dell'atto da compiere.",
-    nota: "Ordinanza Pres. Scarpa, Rel. Trapuzzano. Pronuncia che riequilibra l'orientamento di Cass. 9608/2026 (secondo cui il difensore non poteva cumulare in sé i ruoli di parte e di assistente), chiarendo che ciò che conta è la sussistenza di un'apposita procura sostanziale distinta dalla procura alle liti. Cita Cass. 8473/2019 e Cass. 14676/2025. Caso di un condominio. Pubblicata su Diritto Bancario il 21 maggio 2026. Implicazioni operative: il difensore costituito può partecipare alla mediazione anche in qualità di rappresentante sostanziale, purché munito di procura speciale scritta separata, contenente il potere di disporre del diritto controverso.",
+    nota: "Ordinanza Pres. Scarpa, Rel. Trapuzzano. Pronuncia che, dopo le letture restrittive di Cass. 9608/2026, chiarisce che ciò che conta è la sussistenza di un'apposita procura sostanziale distinta dalla procura alle liti. Cita Cass. 8473/2019 e Cass. 14676/2025. Caso di un condominio. Pubblicata su Diritto Bancario il 21 maggio 2026. Implicazioni operative: il difensore costituito può partecipare alla mediazione anche in qualità di rappresentante sostanziale, purché munito di procura speciale scritta separata, contenente il potere di disporre del diritto controverso.",
     riferimentiNormativi: ["Art. 8 D.Lgs. 28/2010", "Art. 1392 c.c.", "Art. 2643 c.c.", "Cass. 8473/2019", "Cass. 14676/2025", "Cass. 9608/2026"],
     temiChiave: ["procura sostanziale", "difensore", "mediazione obbligatoria", "forma scritta", "non autenticazione", "rappresentanza"],
     fonteUrl: "https://www.dirittobancario.it/art/sulla-procura-sostanziale-nel-procedimento-di-mediazione/",
