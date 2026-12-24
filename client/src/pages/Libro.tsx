@@ -1,11 +1,11 @@
 import { SeoHead } from "@/components/SeoHead";
 
 const libri = [
-  { lang: "it", nome: "Italiano", titolo: "La mediazione senza confini", sottotitolo: "Sistemi, numeri, leggi e riforme · Edizione 2026", file: "la-mediazione-senza-confini-2026", pagine: 317, mb: "6,8", pulsante: "Scarica il PDF" },
-  { lang: "fr", nome: "Français", titolo: "La médiation sans frontières", sottotitolo: "Systèmes, chiffres, lois et réformes · Édition 2026", file: "la-mediation-sans-frontieres-2026", pagine: 289, mb: "4,6", pulsante: "Télécharger le PDF" },
-  { lang: "en", nome: "English", titolo: "Mediation without borders", sottotitolo: "Systems, figures, laws and reforms · 2026 Edition", file: "mediation-without-borders-2026", pagine: 278, mb: "4,4", pulsante: "Download PDF" },
-  { lang: "de", nome: "Deutsch", titolo: "Die Mediation ohne Grenzen", sottotitolo: "Systeme, Zahlen, Gesetze und Reformen · Ausgabe 2026", file: "mediation-ohne-grenzen-2026", pagine: 300, mb: "4,6", pulsante: "PDF herunterladen" },
-  { lang: "es", nome: "Español", titolo: "La mediación sin fronteras", sottotitolo: "Sistemas, cifras, leyes y reformas · Edición 2026", file: "la-mediacion-sin-fronteras-2026", pagine: 287, mb: "4,5", pulsante: "Descargar PDF" },
+  { lang: "it", nome: "Italiano", titolo: "La mediazione senza confini", sottotitolo: "Sistemi, numeri, leggi e riforme · Edizione 2026", file: "la-mediazione-senza-confini-2026", pagine: 324, mb: "6,8", pulsante: "Scarica il PDF" },
+  { lang: "fr", nome: "Français", titolo: "La médiation sans frontières", sottotitolo: "Systèmes, chiffres, lois et réformes · Édition 2026", file: "la-mediation-sans-frontieres-2026", pagine: 295, mb: "4,6", pulsante: "Télécharger le PDF" },
+  { lang: "en", nome: "English", titolo: "Mediation without borders", sottotitolo: "Systems, figures, laws and reforms · 2026 Edition", file: "mediation-without-borders-2026", pagine: 284, mb: "4,5", pulsante: "Download PDF" },
+  { lang: "de", nome: "Deutsch", titolo: "Die Mediation ohne Grenzen", sottotitolo: "Systeme, Zahlen, Gesetze und Reformen · Ausgabe 2026", file: "mediation-ohne-grenzen-2026", pagine: 306, mb: "4,6", pulsante: "PDF herunterladen" },
+  { lang: "es", nome: "Español", titolo: "La mediación sin fronteras", sottotitolo: "Sistemas, cifras, leyes y reformas · Edición 2026", file: "la-mediacion-sin-fronteras-2026", pagine: 293, mb: "4,5", pulsante: "Descargar PDF" },
 ];
 
 export default function Libro() {
