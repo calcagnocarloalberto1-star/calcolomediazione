@@ -113,12 +113,12 @@ export const PRONUNCE_LEGITTIMITA_MEDIAZIONE: PronunciaAI[] = [
     presidente: "Rubino",
     relatore: "Gianniti",
     titolo:
-      "Mediazione obbligatoria: il difensore non puo' cumulare i ruoli di parte e assistente",
+      "Mediazione obbligatoria: deve comparire la parte onerata, di persona o con rappresentante sostanziale",
     tema: "procura_sostanziale",
     massima:
-      "In tema di mediazione obbligatoria o demandata ex D.Lgs. 28/2010, la condizione di procedibilita' della domanda giudiziale e' collegata all'effettivo esperimento del procedimento. La condizione si considera soddisfatta quando al primo incontro almeno la parte ritualmente onerata compaia personalmente ovvero tramite un rappresentante munito di adeguati poteri sostanziali. La sola comparizione dell'avvocato, anche se munito di procura, non e' idonea quando il difensore non possa cumulare in se' i distinti ruoli di parte e di suo assistente.",
+      "In tema di mediazione obbligatoria o demandata ex D.Lgs. 28/2010, la condizione di procedibilita' della domanda giudiziale e' collegata all'effettivo esperimento del procedimento. La condizione si considera soddisfatta quando al primo incontro almeno la parte ritualmente onerata compaia personalmente ovvero tramite un rappresentante munito di adeguati poteri sostanziali. La sola comparizione del difensore privo di poteri sostanziali non e' idonea; Cass. 10978/2026 e 21405/2026 ammettono che il rappresentante sia il difensore, se munito di procura speciale sostanziale.",
     principio:
-      "La condizione di procedibilita' della mediazione obbligatoria richiede la partecipazione effettiva della parte (personalmente o tramite rappresentante sostanziale distinto), non surrogabile dal solo difensore.",
+      "La condizione di procedibilita' della mediazione obbligatoria richiede la partecipazione effettiva della parte (personalmente o tramite rappresentante sostanziale), non surrogabile dal difensore privo di poteri sostanziali.",
     citazioneFormale:
       "Cass. civ., Sez. III, ord. 15 aprile 2026, n. 9608 (Pres. Rubino, Rel. Gianniti)",
     riferimenti: [
